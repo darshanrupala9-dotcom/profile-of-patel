@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Darshan Rupala Portfolio</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+  color:#222;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 10%;
+  background:#111;
+
+  z-index:1000;
+}
+
+.logo{
+  color:#fff;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#00bfff;
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  padding:120px 10% 80px;
+  gap:60px;
+
+  flex-wrap:wrap;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero-text h1{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.hero-text h1 span{
+  color:#00bfff;
+}
+
+.hero-text p{
+  font-size:18px;
+  line-height:1.7;
+  margin-bottom:30px;
+}
+
+.btn{
+  background:#00bfff;
+  color:white;
+  padding:14px 30px;
+  border-radius:8px;
+  text-decoration:none;
+  transition:0.3s;
+  display:inline-block;
+}
+
+.btn:hover{
+  background:#0095cc;
+}
+
+.hero-image{
+  flex:1;
+  text-align:center;
+}
+
+.hero-image img{
+  width:350px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* ABOUT */
+
+.about{
+  padding:100px 10%;
+  background:white;
+  text-align:center;
+}
+
+.about h2{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.about p{
+  max-width:700px;
+  margin:auto;
+  line-height:1.8;
+  font-size:18px;
+}
+
+/* PROJECTS */
+
+.projects{
+  padding:100px 10%;
+}
+
+.projects h2{
+  text-align:center;
+  margin-bottom:50px;
+  font-size:50px;
+}
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:30px;
+}
+
+.project-card{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+  transition:0.3s;
+}
+
+.project-card:hover{
+  transform:translateY(-8px);
+}
+
+.project-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.project-card h3{
+  padding:20px 20px 10px;
+}
+
+.project-card p{
+  padding:0 20px 20px;
+  line-height:1.6;
+}
+
+.visit-btn{
+  display:inline-block;
+
+  margin:0 20px 25px;
+
+  background:#111;
+  color:white;
+
+  padding:12px 24px;
+
+  border-radius:8px;
+
+  text-decoration:none;
+
+  transition:0.3s;
+}
+
+.visit-btn:hover{
+  background:#00bfff;
+}
+
+/* FOOTER */
+
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+/* ANIMATION */
+
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all 0.8s ease;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .hero{
+    text-align:center;
+  }
+
+  .hero-text h1{
+    font-size:38px;
+  }
+
+  .hero-image img{
+    width:280px;
+  }
+
+  .projects h2{
+    font-size:36px;
+  }
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+  <div class="logo">
+    DARSHAN RUPALA
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+  </ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero fade" id="home">
+
+  <div class="hero-text">
+
+    <h1>
+      Hello, I'm
+      <span>DARSHAN RUPALA</span>
+    </h1>
+
+    <p>
+      Frontend Developer & Website Designer.
+      I create modern responsive websites with
+      clean UI and smooth user experience.
+    </p>
+
+    <a href="#projects" class="btn">
+      Learn More
+    </a>
+
+  </div>
+
+  <div class="hero-image">
+
+    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=600"
+    alt="Darshan">
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about fade" id="about">
+
+  <h2>About Me</h2>
+
+  <p>
+    My name is Darshan Rupala.
+    I love creating modern responsive websites using
+    HTML, CSS and JavaScript.
+
+    I continuously improve my frontend development
+    skills and enjoy building clean UI designs.
+  </p>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects fade" id="projects">
+
+  <h2>My Projects</h2>
+
+  <div class="projects-grid">
+
+    <!-- PROJECT 1 -->
+
+    <div class="project-card">
+
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800"
+      alt="gym project">
+
+      <h3>Gym Login Project</h3>
+
+      <p>
+        Responsive gym login website using
+        HTML CSS and JavaScript.
+      </p>
+
+      <a href="https://darshanrupala9-dotcom.github.io/gym-login/"
+      target="_blank"
+      class="visit-btn">
+
+        Visit Website
+
+      </a>
+
+    </div>
+
+    <!-- PROJECT 2 -->
+
+    <div class="project-card">
+
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800"
+      alt="gym website">
+
+      <h3>Final Gym Website</h3>
+
+      <p>
+        Complete modern gym website with responsive design
+        and smooth UI.
+      </p>
+
+      <a href="https://darshanrupala9-dotcom.github.io/final-gym-website/"
+      target="_blank"
+      class="visit-btn">
+
+        Visit Website
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <p>
+    © 2024 Darshan Rupala Portfolio
+  </p>
+
+</footer>
+
+<script>
+
+/* SCROLL ANIMATION */
+
+const fadeElements =
+document.querySelectorAll('.fade');
+
+const observer =
+new IntersectionObserver((entries)=>{
+
+  entries.forEach(entry=>{
+
+    if(entry.isIntersecting){
+
+      entry.target.classList.add('show');
+
+    }
+
+  });
+
+},{
+  threshold:0.2
+});
+
+fadeElements.forEach(el=>{
+  observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
